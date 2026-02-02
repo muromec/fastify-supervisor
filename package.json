@@ -1,0 +1,16 @@
+{
+  "name": "fastify-super",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./index.js",
+    "start:worker": "node ./worker.js"
+  },
+  "dependencies": {
+    "fastify": "^5.7.2"
+  }
+}
